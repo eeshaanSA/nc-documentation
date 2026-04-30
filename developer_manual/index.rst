@@ -15,15 +15,14 @@ Table of contents
     :maxdepth: 2
 
     prologue/index
-    release_notes/index
     getting_started/index
     basics/index
+    api_reference/index
     app_development/index
     exapp_development/index
-    server/index
-    digging_deeper/index
     app_publishing_maintenance/index
-    design/index
-    html_css_design/index
+    server/index
+    extending/index
+    design_guidelines/index
     client_apis/index
-    desktop/index
+    release_notes/index

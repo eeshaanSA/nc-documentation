@@ -1,6 +1,6 @@
-==============
-Digging deeper
-==============
+===================
+Extending Nextcloud
+===================
 
 .. toctree::
    :maxdepth: 3

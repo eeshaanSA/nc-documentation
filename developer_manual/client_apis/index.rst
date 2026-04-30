@@ -1,8 +1,8 @@
 .. _apiindex:
 
-=======================
-Clients and Client APIs
-=======================
+==================
+Client Development
+==================
 
 .. toctree::
     :maxdepth: 2
@@ -12,8 +12,7 @@ Clients and Client APIs
     android_library/index
     files
     LoginFlow/index
-    OCS/index
     RemoteWipe/index
-    WebDAV/index
     ClientIntegration/index
+    building
 

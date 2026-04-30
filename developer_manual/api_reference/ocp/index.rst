@@ -1,5 +1,6 @@
-API reference
-=============
+====================
+OCP: PHP Public API
+====================
 
 
 PHP public API

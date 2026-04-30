@@ -13,6 +13,5 @@ Please make sure you have set up a :ref:`devenv`.
    code-back-end
    static-analysis
    unit-testing
-   externalapi
    architecture/index
    ../how_to/index

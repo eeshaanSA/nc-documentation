@@ -1,6 +1,6 @@
-==============
-Basic concepts
-==============
+========
+Concepts
+========
 
 .. toctree::
    :maxdepth: 2

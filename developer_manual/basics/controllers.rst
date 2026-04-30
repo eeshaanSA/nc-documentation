@@ -461,7 +461,7 @@ In order to simplify exchange of data between the Nextcloud backend and any clie
 Here, JSON and XML responders have been prepared and are installed without additional effort.
 
 .. note::
-    The usage of OCS is closely related to the usage of :doc:`../digging_deeper/rest_apis`.
+    The usage of OCS is closely related to the usage of :doc:`../api_reference/rest_apis`.
     Unless you have a clear use-case, it is advised to use OCS over pure REST.
     A more detailed description can be found in :ref:`ocs-vs-rest`.
 

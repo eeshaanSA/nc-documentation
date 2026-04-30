@@ -175,7 +175,7 @@ The following tables are now using snowflake ids:
 - ``oc_jobs``
 - ``oc_share_external``
 
-The API related to these tables are now using a string instead of a int. See Changed APIs section and :doc:`/digging_deeper/snowflake_ids`.
+The API related to these tables are now using a string instead of a int. See Changed APIs section and :doc:`/extending/snowflake_ids`.
 
 Added Events
 ^^^^^^^^^^^^
@@ -199,7 +199,7 @@ Added APIs
 
 - This version allows to expose some Nextcloud related metrics using OpenMetrics format.
   You can add your own exporters by implementing ``\OCP\OpenMetrics\IMetricFamily`` interface.
-  See :doc:`/digging_deeper/openmetrics` for more information.
+  See :doc:`/extending/openmetrics` for more information.
 
 - ``ImageToTextOpticalCharacterRecognition`` TaskProcessing task type was added
 

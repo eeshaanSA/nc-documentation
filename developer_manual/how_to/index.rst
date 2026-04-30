@@ -1,6 +1,6 @@
-===============
-How to test ...
-===============
+====================
+Testing Integrations
+====================
 
 This page should explain how to test given features in Nextcloud.
 
